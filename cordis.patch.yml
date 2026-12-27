@@ -1,0 +1,3 @@
+- insert:
+    - id: "@traxinu/dsh-game-center:arcade"
+      name: "@traxinu/dsh-game-center"

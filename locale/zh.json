@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "怀旧游戏厅",
+    "description": "在 DSH 左侧栏打开「怀旧游戏厅」，导入自备的 SFC / SNES、FC / NES、GBA、GB / GBC、MD / Genesis、PS1、N64、NDS、SMS、Game Gear ROM（例如 SFC 的《霸王的大陆2》），在浏览器内本地运行。支持键盘游玩、3 个即时存档槽、电池存档、退出自动续玩、游戏截图与全屏。新增免费 ROM 下载：只收录可自由分发的开源 / 同人游戏。ROM、截图和存档只保存在当前浏览器的 IndexedDB，不会上传。插件不附带商业游戏，请只导入您有权使用的 ROM。"
+  }
+}

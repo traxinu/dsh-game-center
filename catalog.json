@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "notice": "Only openly licensed, freely redistributable homebrew ROMs are listed. Commercial games and Sony BIOS files are not provided.",
+  "entries": [
+    {
+      "id": "sblobber64",
+      "title": "Sblobber 64",
+      "system": "n64",
+      "description": "N64brew Game Jam #1 的 3D 小游戏：操控一坨史莱姆/软泥闯关。",
+      "author": "vrgl117.games",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/vrgl117-games/sblobber64/blob/main/LICENSE",
+      "sourceUrl": "https://github.com/vrgl117-games/sblobber64",
+      "files": [
+        {
+          "fileName": "Sblobber 64.z64",
+          "url": "https://github.com/vrgl117-games/sblobber64/releases/download/n64brew-jam-1/sblobber64.z64",
+          "size": 5819136
+        }
+      ]
+    },
+    {
+      "id": "ps1-dvd-logo-demo",
+      "title": "PS1 DVD Logo Demo",
+      "system": "psx",
+      "description": "Alex Free 的 PS1 弹跳 DVD 标志小演示，使用内置 OpenBIOS；需要同时下载 .cue 和 .bin。",
+      "author": "Alex Free",
+      "license": "BSD-3-Clause",
+      "licenseUrl": "https://github.com/alex-free/ps1-dvd-logo-demo/blob/master/license.txt",
+      "sourceUrl": "https://github.com/alex-free/ps1-dvd-logo-demo",
+      "files": [
+        {
+          "fileName": "PS1 DVD Logo Demo.cue",
+          "asset": "samples/ps1-dvd-logo/dvd-logo-demo.cue",
+          "size": 76
+        },
+        {
+          "fileName": "dvd-logo-demo.bin",
+          "asset": "samples/ps1-dvd-logo/dvd-logo-demo.bin",
+          "size": 9737280
+        }
+      ]
+    },
+    {
+      "id": "blimp-chicken",
+      "title": "Blimp Chicken",
+      "system": "nds",
+      "description": "My-name-is-TJ 的 3D 飞艇街机小游戏：躲开战斗机、撞毁大楼，用触屏投瓶。",
+      "author": "My-name-is-TJ",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/My-name-is-TJ/blimp-chicken-ds/blob/main/LICENSE",
+      "sourceUrl": "https://github.com/My-name-is-TJ/blimp-chicken-ds",
+      "files": [
+        {
+          "fileName": "BlimpChicken.nds",
+          "url": "https://github.com/My-name-is-TJ/blimp-chicken-ds/releases/download/NdsFile/BlimpChicken.nds",
+          "size": 1145856
+        }
+      ]
+    }
+  ]
+}

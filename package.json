@@ -1,0 +1,62 @@
+{
+  "name": "@traxinu/dsh-game-center",
+  "version": "1.1.3",
+  "type": "module",
+  "description": "Play SFC, FC/NES, GBA, GB/GBC, MD, PS1, N64, NDS, SMS and Game Gear games locally inside DeepSeek Harness with local saves, instant save slots and fullscreen.",
+  "license": "MIT",
+  "author": "traxinu",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "retro-games",
+    "emulator",
+    "nostalgist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/traxinu/dsh-game-center.git"
+  },
+  "homepage": "https://github.com/traxinu/dsh-game-center#readme",
+  "bugs": {
+    "url": "https://github.com/traxinu/dsh-game-center/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "catalog.json",
+    "src",
+    "assets",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Retro game room",
+    "description": "Open Retro game room from the DSH sidebar and import your own SFC / SNES, FC / NES, GBA, GB / GBC, MD / Genesis, PS1, N64, NDS, SMS, or Game Gear ROMs (such as a Super Famicom copy of Romance of the Three Kingdoms II). Games run locally in the browser with keyboard controls, three manual save-state slots, battery saves, automatic resume when you leave, screenshots, and fullscreen. A curated Free ROM Downloads dialog lists only freely redistributable open-source and homebrew games. ROMs, screenshots, and saves stay in this browser's IndexedDB and are never uploaded. No commercial games are bundled; import only ROMs you may use."
+  }
+}
